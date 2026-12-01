@@ -1,0 +1,36 @@
+---
+import {translate,locale,localPath,languages} from "../i18n";
+const t=translate(Astro.url.pathname);
+import '../styles/app.css';
+import {pages,siteName} from '../site';
+interface Props {title:string;description?:string;article?:boolean}
+const {title: _title,description=pages[localPath(Astro.url.pathname,'zh') as keyof typeof pages]?.description??pages['/'].description,article=false}=Astro.props;
+const pageTitle='anrain';
+const canonical=new URL(Astro.url.pathname,Astro.site);
+const socialImage=new URL('/social.png',Astro.site).href;
+const siteRoot=new URL('/',Astro.site);
+const structured={
+  '@context':'https://schema.org',
+  '@graph':[
+    {'@type':'WebSite','@id':new URL('#website',siteRoot).href,name:siteName,url:siteRoot.href,inLanguage:locale(Astro.url.pathname),description:t('PH2 的个人工作台，记录一加 13T ROM、开源小工具和旧硬件实验。'),publisher:{'@id':new URL('#person',siteRoot).href}},
+    {'@type':'Person','@id':new URL('#person',siteRoot).href,name:'AnRain',alternateName:'PH2',url:'https://github.com/AnRainStu'},
+  ],
+};
+---
+<!doctype html><html lang={locale(Astro.url.pathname)} translate="no"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/><meta name="google" content="notranslate"/><meta name="theme-color" content="#f4f1e7"/><title>{pageTitle}</title>
+ <link rel="icon" href="/logo-mark.webp" type="image/webp"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=JetBrains+Mono:wght@400;500;600;700&display=swap"/><meta name="description" content={t(description)}/><link rel="canonical" href={canonical.href}/>
+{languages.map(lang=><link rel="alternate" hreflang={lang} href={new URL(localPath(Astro.url.pathname,lang),Astro.site).href}/>)}
+<meta property="og:site_name" content={siteName}/><meta property="og:type" content={article?'article':'website'}/><meta property="og:url" content={canonical.href}/><meta property="og:title" content={pageTitle}/><meta property="og:description" content={t(description)}/>
+<meta property="og:image" content={socialImage}/><meta name="twitter:image" content={socialImage}/>
+<script type="application/ld+json" set:html={JSON.stringify(structured)}/>
+<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={pageTitle}/><meta name="twitter:description" content={t(description)}/>
+<script is:inline>
+let theme;
+try{theme=localStorage.getItem('theme')}catch{}
+document.documentElement.dataset.theme=theme==='dark'||theme==='light'?theme:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+</script></head><body class="immersive-body notranslate">
+  <div class="boot" data-boot aria-hidden="true"><span class="boot-brand">AnRain<b>.</b></span><span class="boot-bar"><i></i></span></div>
+  <a class="skip" href="#main">{t('跳至正文')}</a>
+  <main id="main" tabindex="-1" class="immersive-main transition-sheet"><slot/></main>
+  <script>import '../scripts/navigation';</script>
+</body></html>

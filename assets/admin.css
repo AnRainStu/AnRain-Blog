@@ -1,0 +1,25 @@
+.admin-narrow{max-width:760px}
+.admin-back{margin-bottom:1.6rem}
+.admin-back a{display:inline-flex;align-items:center;gap:.4em;font-size:.9rem;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.admin-back a:hover{color:var(--ink);border-color:var(--ink)}
+.admin-narrow>.label{display:block}
+.admin-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem}
+.admin-form{display:grid;gap:1rem;max-width:760px;margin-top:1.5rem}
+.admin-form.inline{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.8rem;max-width:none;border-top:1px solid var(--line);padding-top:1rem}
+.admin-form.inline label{flex:1 1 22rem}
+.admin-form label{display:grid;gap:.35rem;color:var(--muted);font-size:.9rem}
+.admin-form :is(input,select,textarea){background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:.5rem;font:inherit;width:100%}
+.admin-form textarea{resize:vertical;line-height:1.7}
+.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.admin-check{grid-template-columns:auto 1fr;align-items:center;color:var(--ink)}
+.admin-check input{width:auto;accent-color:var(--red)}
+.admin-list{border-top:1px solid var(--ink);margin-top:2rem}
+.admin-row{display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;padding:.9rem;border:1px solid var(--glass-edge);border-radius:20px}
+.admin-row h3{margin:.2rem 0;font-size:1.05rem;overflow-wrap:anywhere}
+.admin-row small{color:var(--muted)}
+.admin-row-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem}
+.admin-row-actions form{display:inline}
+.admin-row-actions .danger{border:0;background:none;color:var(--red);padding:.2rem 0;font:inherit;cursor:pointer}
+.flash{border-left:3px solid var(--red);background:color-mix(in srgb,var(--red) 8%,transparent);padding:.6rem .9rem;color:var(--ink)}
+.notice{border-left:3px solid var(--ink);padding:.5rem .9rem;color:var(--ink)}
+@media(max-width:640px){.admin-grid{grid-template-columns:1fr}.admin-row{grid-template-columns:1fr}}

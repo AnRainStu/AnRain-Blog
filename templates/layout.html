@@ -1,0 +1,49 @@
+{{define "layout"}}<!doctype html>
+<html lang="{{.LangTag}}" translate="no">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/><meta name="google" content="notranslate"/>
+<meta name="theme-color" content="#f4f1e7"/>
+<link rel="canonical" href="{{.Canonical}}"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap"/>
+<meta property="og:image" content="{{.SiteURL}}/social.png"/><meta name="twitter:image" content="{{.SiteURL}}/social.png"/><meta name="twitter:card" content="summary_large_image"/>
+<title>anrain</title>
+{{if .Desc}}<meta name="description" content="{{.Desc}}"/>{{end}}
+<link rel="icon" href="/logo-mark.webp" type="image/webp"/>
+{{if .JSONLD}}<script type="application/ld+json">{{.JSONLD}}</script>{{end}}
+{{if .CSS}}<link rel="stylesheet" href="{{.CSS}}"/>{{end}}
+{{if .Admin}}<link rel="stylesheet" href="/assets/admin.css"/>{{end}}
+<script>let theme;try{theme=localStorage.getItem('theme')}catch(e){}document.documentElement.dataset.theme=theme==='dark'||theme==='light'?theme:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';</script>
+</head>
+<body class="notranslate">
+<a class="skip" href="#main">{{t "跳至正文"}}</a>
+<header class="wrap mast">
+  <a class="brand" href="{{.Prefix}}"><img class="brand-mark" src="/logo-mark.webp" alt="" width="38" height="27"/><span class="brand-word"><b>An</b><em>Rain</em></span></a>
+  <nav class="desktop-nav" aria-label="{{t "主导航"}}">{{range .Nav}}<a href="{{.Path}}"{{if .Current}} aria-current="page"{{end}}>{{.Label}}</a>{{end}}</nav>
+  <div class="mast-tools">
+    <details class="languages"><summary aria-label="Language / 语言 / 言語">{{.LangLabel}}</summary><div>{{range .Languages}}<a href="{{index . 2}}" lang="{{index . 0}}"{{if eq (index . 0) $.Lang}} aria-current="page"{{end}}>{{index . 1}}</a>{{end}}</div></details>
+    <button id="theme-toggle" type="button" aria-label="{{t "夜间模式"}}" title="{{t "夜间模式"}}" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="moon" d="M20 14.1A8.4 8.4 0 0 1 9.9 4a8.4 8.4 0 1 0 10.1 10.1Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button>
+  </div>
+</header>
+<nav class="pocket-nav pocket-nav--three" aria-label="{{t "移动主导航"}}">{{range .Pocket}}<a href="{{.Path}}"{{if .Current}} aria-current="page"{{end}}>{{.Label}}</a>{{end}}</nav>
+<main id="main" tabindex="-1" class="wrap">{{template "content" .}}</main>
+<footer class="wrap foot"><span>© AnRainStudio · {{t "能跑就行"}}</span><a class="credit" href="https://github.com/matsuzaka-yuki" target="_blank" rel="noopener noreferrer"><img src="https://q.qlogo.cn/headimg_dl?dst_uin=3231515355&amp;spec=100&amp;img_type=jpg" alt="" width="22" height="22" loading="lazy" referrerpolicy="no-referrer"/><span>{{t "网站设计"}} Matsuzaka Yuki ↗</span></a></footer>
+<script>
+const root=document.documentElement,button=document.querySelector('#theme-toggle'),reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let manual=['light','dark'].includes((()=>{try{return localStorage.getItem('theme')||''}catch(e){return ''}})());
+const syncTheme=()=>{button.setAttribute('aria-pressed',String(root.dataset.theme==='dark'));document.querySelector('meta[name=theme-color]')?.setAttribute('content',getComputedStyle(root).getPropertyValue('--paper').trim())};
+syncTheme();
+button.addEventListener('click',()=>{
+  const next=root.dataset.theme==='dark'?'light':'dark';
+  const apply=()=>{manual=true;root.dataset.theme=next;try{localStorage.setItem('theme',next)}catch(e){}syncTheme()};
+  if(!document.startViewTransition||reduced.matches){apply();return}
+  const rect=button.getBoundingClientRect(),x=rect.left+rect.width/2,y=rect.top+rect.height/2;
+  root.style.setProperty('--theme-origin',`${x}px ${y}px`);
+  root.style.setProperty('--theme-radius',`${Math.ceil(Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y)))}px`);
+  document.startViewTransition(apply);
+});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',event=>{if(manual)return;root.dataset.theme=event.matches?'dark':'light';syncTheme()});
+document.querySelectorAll('.languages a').forEach(link=>link.addEventListener('click',()=>{const url=new URL(link.href);if(!url.search)url.search=location.search;if(!url.hash)url.hash=location.hash;link.href=url.href}));
+</script>
+</body>
+</html>{{end}}

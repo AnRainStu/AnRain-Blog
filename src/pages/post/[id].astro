@@ -1,0 +1,8 @@
+---
+import Home from '../index.astro';
+import releases from '../../../content/releases.json';
+export function getStaticPaths(){
+  return releases.map(post=>({params:{id:String(post.id)}}));
+}
+---
+<Home/>

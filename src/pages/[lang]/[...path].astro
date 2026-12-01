@@ -1,0 +1,11 @@
+---
+import Home from '../index.astro';
+import releases from '../../../content/releases.json';
+export function getStaticPaths(){
+  return ['en','ja'].flatMap(lang=>[
+    ...[undefined,'about','contact','projects','lab','rom'].map(path=>({params:{lang,path}})),
+    ...releases.map(post=>({params:{lang,path:`post/${post.id}`}})),
+  ]);
+}
+---
+<Home/>

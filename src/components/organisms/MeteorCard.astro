@@ -1,0 +1,33 @@
+---
+import {translate} from '../../i18n';
+const t=translate(Astro.url.pathname);
+const {background=false}=Astro.props;
+const star=(i:number,seed:number)=>((i*137+i*i*19+seed*283)%997)/997;
+---
+<meteor-field class:list={['meteor-card',{'meteor-background':background}]} aria-hidden="true">
+  <svg class="meteor-fallback" viewBox="0 0 540 400" preserveAspectRatio="xMidYMid slice">
+    {Array.from({length:75},(_,i)=>{
+      const x=star(i,1)*540,y=star(i+19,2)*400,length=1+star(i+37,4)**3*18;
+      const dx=x+100,dy=y-239,r=Math.max(1,Math.hypot(dx,dy));
+      return <path d={`M ${x} ${y} q ${(dy-.1*dx)/r*length*.5} ${(-dx-.1*dy)/r*length*.5} ${dy/r*length} ${-dx/r*length}`} opacity={.27+star(i+16,3)*.43}/>;
+    })}
+  </svg>
+  <div class="meteor-render" data-meteor-render></div>
+  {!background&&<><span class="meteor-coordinate">ANRAINSTUDIO <i></i> 01</span>
+  <span class="meteor-title">{t('流星轨迹')}</span></>}
+</meteor-field>
+<style>
+.meteor-card{position:relative;display:block;isolation:isolate;overflow:hidden;min-width:0;height:clamp(16rem,34vw,26rem);margin:0;border:1px solid #c797ed91;border-radius:24px;color:#f6e5ff;background:radial-gradient(ellipse at 2% 65%,#542774,transparent 72%),radial-gradient(ellipse at 90% 16%,#382055,transparent 70%),#160c24;box-shadow:var(--glass-shadow),0 12px 32px #1b12324d}
+.meteor-render,.meteor-fallback{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.meteor-fallback{stroke:#dfcdff;fill:none;stroke-width:1.1;stroke-linecap:round}
+.meteor-card[data-rendering] .meteor-fallback{opacity:0}
+.meteor-render :global(canvas){display:block;width:100%;height:100%}
+.meteor-card::after{content:'';position:absolute;inset:0;pointer-events:none;border-radius:inherit;box-shadow:inset 0 1px #f2c4ff61,inset 0 0 1rem #a87bc02b;background:linear-gradient(0deg,#100b20c4,transparent 32%,transparent 77%,#110e2444),radial-gradient(ellipse at 46% 46%,transparent 52%,#120b2455)}
+.meteor-coordinate,.meteor-title{position:absolute;z-index:1;bottom:1.15rem}
+.meteor-coordinate{right:1.25rem;color:#d4bedf;font:.65rem/1 var(--mono);letter-spacing:.09em}
+.meteor-coordinate i{display:inline-block;width:.32rem;height:.32rem;margin-inline:.35rem;border-radius:50%;background:#b994ef;box-shadow:0 0 11px #c995ff}
+.meteor-title{left:1.25rem;font:.85rem/1 var(--mono);letter-spacing:.09em}
+@media(max-width:740px){.meteor-card{height:clamp(13.5rem,56vw,21rem);border-radius:20px}}
+.meteor-background{position:fixed;inset:0;height:auto;border:0;border-radius:0;box-shadow:none;pointer-events:none}
+.meteor-background::after{background:radial-gradient(ellipse at 48% 44%,transparent 35%,#0b061540 100%);box-shadow:none}
+</style>

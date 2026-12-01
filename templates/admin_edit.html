@@ -1,0 +1,35 @@
+{{define "content"}}
+<section class="section admin-narrow">
+  <nav class="admin-back" aria-label="{{t "返回后台"}}"><a href="/admin">← {{t "返回后台"}}</a></nav>
+  <small class="label">EDITOR　//　{{t "发布内容"}}</small>
+  <h1>{{.Admin.Title}}</h1>
+  <p>{{t "正文按输入的换行展示；链接请填写完整地址。"}}</p>
+  {{if .Admin.Error}}<p class="flash" role="alert">{{.Admin.Error}}</p>{{end}}
+  <form method="post" action="{{if .Admin.New}}/admin/posts{{else}}/admin/posts/{{.Admin.Post.ID}}{{end}}" class="admin-form">
+    <input type="hidden" name="csrf_token" value="{{.Admin.CSRF}}"/>
+    <label>{{t "标题"}}<input name="title" maxlength="200" value="{{.Admin.Post.Title}}" required/></label>
+    <div class="admin-grid">
+      <label>{{t "分类"}}<select name="category" required>
+        {{$current := .Admin.Post.Category}}
+        {{range .Admin.Categories}}<option value="{{.}}"{{if eq . $current}} selected{{end}}>{{.}}</option>{{end}}
+      </select></label>
+      <label>{{t "版本"}}<input name="version" maxlength="100" value="{{.Admin.Post.Version}}" placeholder="{{t "例如：第二版"}}"/></label>
+    </div>
+    <div class="admin-grid">
+      <label>{{t "发布日期"}}<input name="published_at" type="date" value="{{if .Admin.Post.PublishedAt}}{{.Admin.Post.PublishedAt}}{{else}}{{.Today}}{{end}}" required/></label>
+      <label>{{t "下载链接"}}<input name="download_url" type="url" value="{{.Admin.Post.DownloadURL}}" placeholder="https://..."/></label>
+    </div>
+    <div class="admin-grid">
+      <label>{{t "额外链接（可选）"}}<input name="extra_url" type="url" value="{{.Admin.Post.ExtraURL}}" placeholder="{{t "底包、设备树等链接"}}"/></label>
+      <label>{{t "额外链接名称"}}<input name="extra_label" maxlength="60" value="{{.Admin.Post.ExtraLabel}}" placeholder="{{t "例如：设备树、C.701 底包"}}"/></label>
+    </div>
+    <label>{{t "摘要"}}<textarea name="summary" maxlength="500" rows="3" required>{{.Admin.Post.Summary}}</textarea></label>
+    <label>{{t "正文"}}<textarea name="body" maxlength="30000" rows="16" required>{{.Admin.Post.Body}}</textarea></label>
+    <label class="admin-check"><input type="checkbox" name="show_donation" value="1"{{if .Admin.Post.ShowDonation}} checked{{end}}/> {{t "在本篇文章下方显示捐赠弹窗入口"}}</label>
+    <div class="actions">
+      <button class="action" type="submit">{{t "保存文章"}}</button>
+      <a class="action quiet" href="/admin">{{t "取消"}}</a>
+    </div>
+  </form>
+</section>
+{{end}}

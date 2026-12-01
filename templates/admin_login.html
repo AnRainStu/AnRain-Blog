@@ -1,0 +1,13 @@
+{{define "content"}}
+<section class="section admin-narrow">
+  <small class="label">ADMIN ACCESS　//　{{t "管理入口"}}</small>
+  <h1>{{t "管理员登录"}}</h1>
+  <p>{{t "输入管理员密码，管理发布内容。"}}</p>
+  {{if .Admin.Error}}<p class="flash" role="alert">{{.Admin.Error}}</p>{{end}}
+  <form method="post" action="/admin/login" class="admin-form">
+    <input type="hidden" name="csrf_token" value="{{.Admin.CSRF}}"/>
+    <label>{{t "管理员密码"}}<input type="password" name="password" autocomplete="current-password" required/></label>
+    <button class="action" type="submit">{{t "进入后台"}} <span aria-hidden="true">→</span></button>
+  </form>
+</section>
+{{end}}

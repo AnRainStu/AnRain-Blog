@@ -1,0 +1,32 @@
+[
+  {
+    "name": "win-duopro",
+    "lang": "Python",
+    "text": "拿手机陀螺仪、摄像头甚至 ESP32 去控制 Windows 的玻璃效果。没啥用，但很好玩。"
+  },
+  {
+    "name": "REV-Hachimi-Scan",
+    "lang": "Kotlin",
+    "text": "重构了一个本地文档扫描器。扫过的东西不丢，改了能撤，导出不翻车。"
+  },
+  {
+    "name": "usb-android-cleaner",
+    "lang": "C#",
+    "text": "清理安卓往 U 盘里乱拉的文件夹。一个个确认，删的东西进回收站，后悔还来得及。"
+  },
+  {
+    "name": "E3-1225v2-H61-EFI",
+    "lang": "Shell",
+    "text": "E3-1225 v2 + H61 + K420 的 OpenCore EFI，Ventura 能进系统。同款垃圾可以直接抄。"
+  },
+  {
+    "name": "android_manifest_lineage_pagani",
+    "lang": "XML",
+    "text": "一加 13T 编 LineageOS 用的 local manifest。"
+  },
+  {
+    "name": "anrain-rom-blog",
+    "lang": "Python",
+    "text": "就是你现在看的这个网站。"
+  }
+]

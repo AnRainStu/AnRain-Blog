@@ -1,0 +1,35 @@
+---
+import {translate} from "../../i18n";
+const t=translate(Astro.url.pathname);
+import PowerMeter from '../molecules/PowerMeter';
+const {embedded=false}=Astro.props;
+---
+    <div class="hx-cmp glass reveal" id="hx-cmp" data-embedded={embedded||undefined}>
+      <div class="hx-cmp-top">
+        <div class="hx-cmp-tabs" role="tablist" aria-label={t("硬件类别")}>
+          <button type="button" role="tab" data-cat="cpu" aria-selected="true">CPU</button>
+          <button type="button" role="tab" data-cat="gpu" aria-selected="false">{t("显卡")}</button>
+          <button type="button" role="tab" data-cat="soc" aria-selected="false">{t("手机 SoC")}</button>
+        </div>
+        <div class="hx-cmp-actions">
+          <button type="button" data-act="mine">{t("我的垃圾堆")}</button>
+          <button type="button" data-act="swap">⇄ {t("交换 A / B")}</button>
+          <button type="button" data-act="share">{t("复制对比链接")}</button>
+        </div>
+      </div>
+      <div class="hx-cmp-pick" id="hx-cmp-pick"></div>
+      <div class="hx-cmp-table" id="hx-cmp-table" aria-live="polite"></div>
+      <div class="hx-tier" data-hx-tier>
+        <div class="hx-tier-head"><h4>{t('天梯图')}</h4><span data-hx-source></span></div>
+        <ol class="hx-tier-list" id="hx-tier"></ol>
+      </div>
+      <p class="hx-cmp-note">{t("参数取自厂商公开规格，算力为理论 FP32 峰值，仅供参考。二手价自己填（只存在你的浏览器里），会顺手算性价比。终端里也能用")} <code>compare</code>。</p>
+    </div>
+
+<details class="machine"><summary>{t("查看我的主机配置 · neofetch")}</summary><pre>OS     macOS Ventura / OpenCore
+Host   H61 X7-VB
+CPU    Xeon E3-1225 v2 @ 3.20 GHz
+GPU    Quadro K420
+Phones OnePlus 13T · OnePlus 6</pre></details>
+<noscript>{t("硬件参数对比需要 JavaScript。电费可按功耗（千瓦）× 运行小时 × 电价估算。")}</noscript>
+<div id="power-meter"><PowerMeter path={Astro.url.pathname}/></div>

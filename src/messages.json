@@ -1,0 +1,1237 @@
+{
+  "工作台": [
+    "Workbench",
+    "作業台"
+  ],
+  "ROM 档案": [
+    "ROM Archive",
+    "ROM アーカイブ"
+  ],
+  "实验室": [
+    "Lab",
+    "ラボ"
+  ],
+  "硬件实验室": [
+    "Hardware Lab",
+    "ハードウェアラボ"
+  ],
+  "垃圾佬实验室": [
+    "Salvage Lab",
+    "ジャンク実験室"
+  ],
+  "开源项目": [
+    "Projects",
+    "プロジェクト"
+  ],
+  "关于 PH2": [
+    "About PH2",
+    "PH2 について"
+  ],
+  "联系与支持": [
+    "Contact & Support",
+    "連絡・支援"
+  ],
+  "主导航": [
+    "Main navigation",
+    "メインナビゲーション"
+  ],
+  "移动主导航": [
+    "Mobile navigation",
+    "モバイルナビゲーション"
+  ],
+  "工作台目录": [
+    "Workbench directory",
+    "作業台の目次"
+  ],
+  "目录": [
+    "Directory",
+    "目次"
+  ],
+  "关闭目录": [
+    "Close directory",
+    "目次を閉じる"
+  ],
+  "打开交互终端": [
+    "Open terminal",
+    "ターミナルを開く"
+  ],
+  "交互终端": [
+    "Interactive terminal",
+    "対話型ターミナル"
+  ],
+  "关闭终端": [
+    "Close terminal",
+    "ターミナルを閉じる"
+  ],
+  "输入命令": [
+    "Enter a command",
+    "コマンドを入力"
+  ],
+  "夜间模式": [
+    "Dark mode",
+    "ダークモード"
+  ],
+  "加载中": ["Loading", "読み込み中"],
+  "流星轨迹": ["Meteor trails", "流星の軌跡"],
+  "跳过开场": ["Skip intro", "イントロをスキップ"],
+  "跳至正文": [
+    "Skip to content",
+    "本文へ移動"
+  ],
+  "回到顶部": [
+    "Back to top",
+    "ページ上部へ"
+  ],
+  "能跑就行": [
+    "If it runs, it works",
+    "動けばよし"
+  ],
+  "PH2 的工作台": [
+    "PH2’s Workbench",
+    "PH2 の作業台"
+  ],
+  "PH2 的个人工作台　/　正在上学": [
+    "PH2’s workbench / Currently in school",
+    "PH2 の作業台 / 在学中"
+  ],
+  "能刷的都刷了，": [
+    "Flashed whatever I could.",
+    "焼けるものは焼いた。"
+  ],
+  "能捡的都捡了。": [
+    "Salvaged whatever I found.",
+    "拾えるものは拾った。"
+  ],
+  "刷机的、写小工具的、捡垃圾的。": [
+    "Flashing ROMs, writing little tools, and salvaging hardware.",
+    "ROM を焼き、小さなツールを作り、ジャンクを拾う。"
+  ],
+  "下 ROM": [
+    "Get ROMs",
+    "ROM を探す"
+  ],
+  "看我写的东西": [
+    "See my projects",
+    "制作物を見る"
+  ],
+  "最近发布": [
+    "Latest releases",
+    "最新リリース"
+  ],
+  "免费包，不收群众一针一线。刷之前先看帖子里的底包要求。": [
+    "Free releases. Check the base firmware requirements before flashing.",
+    "無料配布です。書き込む前に、記事でベースファームウェアの要件を確認してください。"
+  ],
+  "查看全部 ROM": [
+    "Browse all ROMs",
+    "すべての ROM を閲覧"
+  ],
+  "主站不可用？访问备用下载站": [
+    "Main site down? Visit the mirror",
+    "メインサイトが使えない場合はミラーへ"
+  ],
+  "查找底包": [
+    "Find base firmware",
+    "ベースファームウェアを探す"
+  ],
+  "工作台索引": [
+    "Workbench index",
+    "作業台の索引"
+  ],
+  "项目索引": [
+    "Project index",
+    "プロジェクト索引"
+  ],
+  "个公开仓库：从文档扫描到旧硬件 EFI。": [
+    "public repositories: from document scanning to EFI for older hardware.",
+    "件の公開リポジトリ：文書スキャンから旧型 PC の EFI まで。"
+  ],
+  "给两张二手显卡算笔账，看看差价值不值。": [
+    "Compare two used graphics cards and see if the price difference is worth it.",
+    "中古 GPU を比較して、価格差に見合うか確かめます。"
+  ],
+  "这台 H61 工作机的来历，以及平时折腾的东西。": [
+    "The story behind the H61 work PC and what I tinker with.",
+    "H61 作業機の来歴と、普段取り組んでいること。"
+  ],
+  "刷机遇到问题？带上日志来找我。": [
+    "Trouble flashing? Send me the logs.",
+    "書き込みで問題があれば、ログを添えてご連絡ください。"
+  ],
+  "给岁月以文明，而不是给文明以岁月。": [
+    "Give civilization to time, not time to civilization.",
+    "文明に歳月を与えるのではなく、歳月に文明を与えよ。"
+  ],
+  "弱小和无知不是生存的障碍，傲慢才是。": [
+    "Weakness and ignorance are not barriers to survival. Arrogance is.",
+    "弱さと無知は生存の障害ではない。傲慢こそが障害だ。"
+  ],
+  "前进，前进，不择手段地前进！": [
+    "Forward, forward, move forward by any means!",
+    "前進せよ、前進せよ、手段を選ばず前進せよ！"
+  ],
+  "没关系的，都一样。": [
+    "It’s all right. It’s all the same.",
+    "大丈夫。どれも同じだ。"
+  ],
+  "刘慈欣《三体》": [
+    "Liu Cixin, The Three-Body Problem",
+    "劉慈欣『三体』"
+  ],
+  "章北海 ·《三体》": [
+    "Zhang Beihai, Three-Body",
+    "章北海『三体』"
+  ],
+  "托马斯·维德 ·《三体》": [
+    "Thomas Wade, Three-Body",
+    "トマス・ウェイド『三体』"
+  ],
+  "写过的东西": [
+    "Things I built",
+    "作ったもの"
+  ],
+  "全部仓库": [
+    "All repositories",
+    "全リポジトリ"
+  ],
+  "找我": [
+    "Get in touch",
+    "連絡先"
+  ],
+  "反馈 bug 记得带 log，不然我也不知道哪坏了。": [
+    "Include a log with bug reports so I can see what went wrong.",
+    "不具合報告にはログを添えてください。原因の特定に役立ちます。"
+  ],
+  "QQ群": [
+    "QQ group",
+    "QQ グループ"
+  ],
+  "点击复制": [
+    "Copy",
+    "コピー"
+  ],
+  "已复制 ✓": [
+    "Copied ✓",
+    "コピーしました ✓"
+  ],
+  "复制失败": [
+    "Copy failed",
+    "コピーできませんでした"
+  ],
+  "请手动复制": [
+    "Copy manually",
+    "手動でコピーしてください"
+  ],
+  "请作者喝可乐": [
+    "Buy the author a cola",
+    "作者にコーラをおごる"
+  ],
+  "自愿捐赠，不强制收费。": [
+    "Donations are entirely optional.",
+    "寄付は任意です。"
+  ],
+  "作者提供的捐赠收款码": [
+    "Donation QR code provided by the author",
+    "作者提供の寄付用 QR コード"
+  ],
+  "关闭": [
+    "Close",
+    "閉じる"
+  ],
+  "底包参考": [
+    "Base firmware reference",
+    "ベースファームウェアの参考リンク"
+  ],
+  "以对应帖子要求为准，勿混用。": [
+    "Follow the requirements in the release post. Do not mix firmware versions.",
+    "各リリース記事の指定に従い、異なるファームウェアを混用しないでください。"
+  ],
+  "一加 13T": [
+    "OnePlus 13T",
+    "OnePlus 13T"
+  ],
+  "一加 13T / Pagani": [
+    "OnePlus 13T / Pagani",
+    "OnePlus 13T / Pagani"
+  ],
+  "发布档案": [
+    "Release archive",
+    "リリースアーカイブ"
+  ],
+  "按机型、分类或版本查找发布记录，刷机前核对对应帖子的底包要求。": [
+    "Find releases by device, category, or version. Check the required base firmware before flashing.",
+    "機種、カテゴリ、バージョンで検索できます。書き込み前にベースファームウェアの要件を確認してください。"
+  ],
+  "类原生": [
+    "AOSP-based",
+    "AOSP 系"
+  ],
+  "官改": [
+    "Stock-based",
+    "純正ベース"
+  ],
+  "官改 ROM": [
+    "Stock-based ROM",
+    "純正ベース ROM"
+  ],
+  "移植": [
+    "Ports",
+    "移植版"
+  ],
+  "移植 ROM": [
+    "Ported ROM",
+    "移植 ROM"
+  ],
+  "应用移植": [
+    "App port",
+    "移植アプリ"
+  ],
+  "搜索": [
+    "Search",
+    "検索"
+  ],
+  "标题、版本或正文": [
+    "Title, version, or content",
+    "タイトル、バージョン、本文"
+  ],
+  "分类": [
+    "Category",
+    "カテゴリ"
+  ],
+  "查找": [
+    "Find",
+    "検索する"
+  ],
+  "全部": [
+    "All",
+    "すべて"
+  ],
+  "文件": [
+    "files",
+    "ファイル"
+  ],
+  "返回分类": [
+    "Back to folders",
+    "フォルダーに戻る"
+  ],
+  "滚动鼠标滚轮切换": [
+    "Scroll the wheel to switch",
+    "ホイールで切り替え"
+  ],
+  "滑动屏幕切换": [
+    "Swipe to switch",
+    "スワイプで切り替え"
+  ],
+  "滚动鼠标滚轮": [
+    "Scroll the mouse wheel",
+    "マウスホイールで切り替え"
+  ],
+  "左右滑动": [
+    "Swipe left or right",
+    "左右にスワイプ"
+  ],
+  "没有匹配的发布记录。": [
+    "No matching releases.",
+    "一致するリリースがありません。"
+  ],
+  "清除筛选": [
+    "Clear filters",
+    "絞り込みを解除"
+  ],
+  "刷机前核对": [
+    "Before flashing",
+    "書き込み前の確認"
+  ],
+  "资源与工具": [
+    "Resources & tools",
+    "リソースとツール"
+  ],
+  "设备：一加 13T（Pagani） · 版本：": [
+    "Device: OnePlus 13T (Pagani) · Version: ",
+    "機種：OnePlus 13T（Pagani） · バージョン："
+  ],
+  "本包要求 C.701 底包。": [
+    "This release requires C.701 base firmware.",
+    "このリリースには C.701 のベースファームウェアが必要です。"
+  ],
+  "请先阅读本篇说明，再选择资源或线刷工具。": [
+    "Read these notes before choosing a download or flashing tool.",
+    "ダウンロードや書き込みツールを選ぶ前に、説明を読んでください。"
+  ],
+  "下载资源": [
+    "Download",
+    "ダウンロード"
+  ],
+  "紫罗兰工具箱": [
+    "Violet Toolbox",
+    "Violet Toolbox"
+  ],
+  "本篇索引": [
+    "On this page",
+    "この記事の目次"
+  ],
+  "原文为中文。": [
+    "Original release notes are in Chinese.",
+    "リリースノートの原文は中国語です。"
+  ],
+  "工作台藏品": [
+    "Workbench collection",
+    "作業台の展示品"
+  ],
+  "图版": [
+    "Plate",
+    "図版"
+  ],
+  "上一张图版": [
+    "Previous plate",
+    "前の図版"
+  ],
+  "下一张图版": [
+    "Next plate",
+    "次の図版"
+  ],
+  "H61 工作机": [
+    "H61 work PC",
+    "H61 作業機"
+  ],
+  "E3-1225 v2 搭配 Quadro K420，旧主机继续跑 Ventura。": [
+    "An E3-1225 v2 and a Quadro K420 keep this old PC running Ventura.",
+    "E3-1225 v2 と Quadro K420 を搭載した旧型 PC で Ventura が稼働中。"
+  ],
+  "代号 Pagani。类原生、官改和移植包按机型归档。": [
+    "Codename Pagani. Browse AOSP-based, stock-based, and ported ROMs.",
+    "コードネームは Pagani。AOSP 系、純正ベース、移植版 ROM を収録。"
+  ],
+  "四核四线程的 E3-1225 v2，放上实验台和其他处理器比一比。": [
+    "Compare this four-core, four-thread E3-1225 v2 with other processors.",
+    "4 コア 4 スレッドの E3-1225 v2 を他の CPU と比較できます。"
+  ],
+  "查看项目索引": [
+    "View projects",
+    "制作物を見る"
+  ],
+  "翻阅发布档案": [
+    "Browse releases",
+    "リリースを見る"
+  ],
+  "打开 CPU 对比": [
+    "Open CPU comparison",
+    "CPU 比較を開く"
+  ],
+  "H61 工作机主板分解示意：处理器、内存插槽和扩展槽": [
+    "H61 motherboard diagram: CPU, memory slots, and expansion slots",
+    "H61 マザーボードの分解図：CPU、メモリスロット、拡張スロット"
+  ],
+  "AnRain 的头像": [
+    "AnRain’s avatar",
+    "AnRain のアバター"
+  ],
+  "平时给一加 13T 编 ROM，类原生、官改、移植都搞。编一次几个小时，修 bug 主要靠群友反馈和玄学。": [
+    "I build AOSP-based, stock-based, and ported ROMs for the OnePlus 13T. Builds take hours; bug fixes start with community reports and a little luck.",
+    "OnePlus 13T 向けに AOSP 系、純正ベース、移植版 ROM をビルドしています。ビルドに数時間かかり、不具合修正はコミュニティからの報告と少しの運頼みです。"
+  ],
+  "其余时间写 Android 和 Windows 小工具。主力电脑是 E3-1225 v2 配 K420 亮机卡，跑黑苹果。为什么不买新的？问就是便宜。": [
+    "I also write little tools for Android and Windows. My main PC uses an E3-1225 v2 and a K420 to run macOS. Why not buy a new one? This one is cheap.",
+    "ほかに Android と Windows 向けの小さなツールを作っています。メイン PC は E3-1225 v2 と K420 で macOS を動かしています。買い替えない理由は、安いからです。"
+  ],
+  "会点啥": [
+    "What I do",
+    "やっていること"
+  ],
+  "Android 系统": [
+    "Android systems",
+    "Android システム"
+  ],
+  "设备树、manifest、内核。类原生、官改、移植都在搞。": [
+    "Device trees, manifests, kernels, and ROM builds and ports.",
+    "デバイスツリー、マニフェスト、カーネル、ROM のビルドと移植。"
+  ],
+  "安卓 App": [
+    "Android apps",
+    "Android アプリ"
+  ],
+  "Kotlin。扫描件别丢、导出别崩，就这点追求。": [
+    "Kotlin. Keep scans safe and exports reliable.",
+    "Kotlin。スキャンを失わず、書き出しが落ちないことを大切に。"
+  ],
+  "Windows 小工具": [
+    "Windows utilities",
+    "Windows ツール"
+  ],
+  "Python 和 C#。拿手机陀螺仪控制窗口玻璃效果。": [
+    "Python and C#. Control window effects with a phone’s gyroscope.",
+    "Python と C#。スマホのジャイロでウィンドウのガラス効果を操作。"
+  ],
+  "硬件": [
+    "Hardware",
+    "ハードウェア"
+  ],
+  "OpenCore 黑苹果、ESP32。老硬件不榨干不算完。": [
+    "OpenCore, Hackintosh, and ESP32. Getting the most out of old hardware.",
+    "OpenCore、Hackintosh、ESP32。古い機材をとことん活用します。"
+  ],
+  "工具 / 03": [
+    "Tools / 03",
+    "ツール / 03"
+  ],
+  "挑两三件硬件，看看差在哪里。": [
+    "Choose two or three parts and see how they compare.",
+    "パーツを 2～3 個選んで違いを比較します。"
+  ],
+  "硬件类别": [
+    "Hardware category",
+    "ハードウェアの種類"
+  ],
+  "显卡": [
+    "GPU",
+    "GPU"
+  ],
+  "手机 SoC": [
+    "Mobile SoC",
+    "モバイル SoC"
+  ],
+  "我的垃圾堆": [
+    "My hardware pile",
+    "手持ちのジャンク"
+  ],
+  "交换 A / B": [
+    "Swap A / B",
+    "A / B を入れ替え"
+  ],
+  "复制对比链接": [
+    "Copy comparison link",
+    "比較リンクをコピー"
+  ],
+  "查看我的主机配置 · neofetch": [
+    "View my setup · neofetch",
+    "PC 構成を見る · neofetch"
+  ],
+  "硬件参数对比需要 JavaScript。电费可按功耗（千瓦）× 运行小时 × 电价估算。": [
+    "Hardware comparisons require JavaScript. Estimate costs as power (kW) × hours × electricity rate.",
+    "ハードウェア比較には JavaScript が必要です。消費電力（kW）× 使用時間 × 電気料金単価で概算できます。"
+  ],
+  "参数取自厂商公开规格，算力为理论 FP32 峰值，仅供参考。二手价自己填（只存在你的浏览器里），会顺手算性价比。终端里也能用": [
+    "Specs are from manufacturers; FP32 figures are theoretical peaks. Enter used prices to compare value; they stay in this browser. Terminal command:",
+    "仕様はメーカー公表値、FP32 は理論最大値です。中古価格はブラウザー内だけに保存されます。ターミナルコマンド："
+  ],
+  "电费计算器": [
+    "Electricity cost calculator",
+    "電気代計算機"
+  ],
+  "垃圾佬最怕的不是贵，是电费。": [
+    "The real cost of old hardware is often the power bill.",
+    "古い機材で一番気になるのは電気代。"
+  ],
+  "整机功耗（W）": [
+    "System power (W)",
+    "システム消費電力（W）"
+  ],
+  "每天运行（小时）": [
+    "Hours per day",
+    "1 日の稼働時間"
+  ],
+  "电价（元/度）": [
+    "Rate (CNY/kWh)",
+    "単価（元/kWh）"
+  ],
+  "填入 A 的 TDP": [
+    "Use A’s TDP",
+    "A の TDP を入力"
+  ],
+  "每天": [
+    "Daily",
+    "1 日"
+  ],
+  "每月": [
+    "Monthly",
+    "1 か月"
+  ],
+  "每年": [
+    "Yearly",
+    "1 年"
+  ],
+  "请输入有效数值，每天最多 24 小时。": [
+    "Enter valid values, with no more than 24 hours per day.",
+    "有効な値を入力してください。1 日は最大 24 時間です。"
+  ],
+  "型号": [
+    "Model",
+    "モデル"
+  ],
+  "不选": [
+    "None",
+    "選択なし"
+  ],
+  "对比项": [
+    "Comparison slot",
+    "比較対象"
+  ],
+  "二手价": [
+    "Used price",
+    "中古価格"
+  ],
+  "可选": [
+    "Optional",
+    "任意"
+  ],
+  "提示": [
+    "Tip",
+    "ヒント"
+  ],
+  "至少选两个才能对比。": [
+    "Select at least two items to compare.",
+    "比較するには 2 つ以上選んでください。"
+  ],
+  "PH2 的个人工作台，记录一加 13T ROM、开源小工具和旧硬件实验。": [
+    "PH2’s workbench for OnePlus 13T ROMs, open-source tools, and older hardware experiments.",
+    "OnePlus 13T の ROM、オープンソースツール、旧型機材の実験を記録する PH2 の作業台。"
+  ],
+  "查找一加 13T（Pagani）的类原生、官改和移植 ROM，查看版本、刷机说明和下载资源。": [
+    "Browse OnePlus 13T (Pagani) ROMs, flashing instructions, and downloads.",
+    "OnePlus 13T（Pagani）向け ROM、書き込み手順、ダウンロードを探せます。"
+  ],
+  "对比 CPU、显卡和手机 SoC，估算二手硬件性价比与日常用电成本。": [
+    "Compare processors, GPUs, and mobile chips, and estimate electricity costs.",
+    "CPU、GPU、スマホ向け SoC を比較し、電気代を見積もれます。"
+  ],
+  "浏览 PH2 的开源项目，包括文档扫描、桌面工具、设备清单和旧硬件 EFI。": [
+    "Explore PH2’s open-source scanning, desktop, device, and EFI projects.",
+    "PH2 のスキャン、デスクトップ、デバイス、EFI 関連のオープンソースプロジェクト。"
+  ],
+  "了解 AnRainStudio 的维护者 PH2、常用硬件和开发方向。": [
+    "Meet PH2, the maintainer of AnRainStudio, and see what hardware and tools they use.",
+    "AnRainStudio のメンテナー PH2 と、使用機材や開発分野について。"
+  ],
+  "通过 GitHub 或 QQ 群联系 PH2，提交带日志的问题反馈，或自愿支持作者。": [
+    "Contact PH2 on GitHub or QQ with bug logs, or optionally support the author.",
+    "GitHub または QQ で PH2 に連絡し、ログ付きで不具合を報告したり、任意で作者を支援したりできます。"
+  ],
+  "PH2 移植｜一加 13T · HyperOS 4.0": [
+    "PH2 Port — OnePlus 13T · HyperOS 4.0",
+    "PH2 移植版 — OnePlus 13T · HyperOS 4.0"
+  ],
+  "HyperOS 4.0 移植包。": [
+    "HyperOS 4.0 port.",
+    "HyperOS 4.0 の移植版。"
+  ],
+  "Android 17 类原生": [
+    "Android 17 AOSP-based ROMs",
+    "Android 17 AOSP 系 ROM"
+  ],
+  "Infinity X、LineageOS 24.0 与 uwuAOSP 更新记录。": [
+    "Updates for Infinity X, LineageOS 24.0, and uwuAOSP.",
+    "Infinity X、LineageOS 24.0、uwuAOSP の更新記録。"
+  ],
+  "设备树": [
+    "Device tree",
+    "デバイスツリー"
+  ],
+  "Android 16 类原生": [
+    "Android 16 AOSP-based ROMs",
+    "Android 16 AOSP 系 ROM"
+  ],
+  "InfinityX、MistOS、uwuAOSP 与 Avium 更新和下载。": [
+    "Updates and downloads for InfinityX, MistOS, uwuAOSP, and Avium.",
+    "InfinityX、MistOS、uwuAOSP、Avium の更新とダウンロード。"
+  ],
+  "C.701 底包": [
+    "C.701 base firmware",
+    "C.701 ベースファームウェア"
+  ],
+  "PH2 移植纯净版｜一加 13T · Flyme 12.7": [
+    "PH2 Debloated Port — OnePlus 13T · Flyme 12.7",
+    "PH2 軽量移植版 — OnePlus 13T · Flyme 12.7"
+  ],
+  "免费包，为人民服务。替换谷歌相机，修复若干问题。": [
+    "Free build with a camera replacement and several fixes.",
+    "カメラの差し替えと複数の修正を含む無料ビルド。"
+  ],
+  "PH2 移植｜一加 13T · Nothing OS 4.0": [
+    "PH2 Port — OnePlus 13T · Nothing OS 4.0",
+    "PH2 移植版 — OnePlus 13T · Nothing OS 4.0"
+  ],
+  "修复开发者选项、部分音频库、铃声与震动，运营商视频通话部分修复。": [
+    "Fixes developer options, some audio libraries, ringtones, vibration, and parts of carrier video calling.",
+    "開発者向けオプション、一部の音声ライブラリ、着信音、振動、キャリアビデオ通話の一部を修正。"
+  ],
+  "移植 ColorApp": [
+    "ColorApp port",
+    "ColorApp 移植版"
+  ],
+  "ColorApp 移植资源下载。": [
+    "Downloads for the ColorApp port.",
+    "ColorApp 移植版のダウンロード。"
+  ],
+  "PH2 官改纯净版｜一加 13T · ColorOS 17": [
+    "PH2 Debloated Stock Build — OnePlus 13T · ColorOS 17",
+    "PH2 純正軽量版 — OnePlus 13T · ColorOS 17"
+  ],
+  "解锁 FB，清理广告与推荐，替换浏览器和系统安装器。": [
+    "Unlocks FB, removes ads and recommendations, and replaces the browser and installer.",
+    "FB を解除し、広告とおすすめを削除。ブラウザーとインストーラーを差し替え。"
+  ],
+  "拿手机陀螺仪、摄像头甚至 ESP32 去控制 Windows 的玻璃效果。没啥用，但很好玩。": [
+    "Control Windows glass effects with a phone’s gyroscope, camera, or even an ESP32. Not very useful, but fun.",
+    "スマホのジャイロやカメラ、ESP32 で Windows のガラス効果を操作。実用性はともかく楽しい。"
+  ],
+  "重构了一个本地文档扫描器。扫过的东西不丢，改了能撤，导出不翻车。": [
+    "A rebuilt local document scanner with persistent scans, undo, and export.",
+    "スキャンの保存、編集の取り消し、書き出しに対応するローカル文書スキャナー。"
+  ],
+  "清理安卓往 U 盘里乱拉的文件夹。一个个确认，删的东西进回收站，后悔还来得及。": [
+    "Clean Android folders from USB drives. Confirm each one and recover it from the trash if needed.",
+    "USB ドライブの Android フォルダーを一つずつ確認して整理。削除後もごみ箱から復元できます。"
+  ],
+  "E3-1225 v2 + H61 + K420 的 OpenCore EFI，Ventura 能进系统。同款垃圾可以直接抄。": [
+    "OpenCore EFI for an E3-1225 v2, H61, and K420 setup that boots Ventura.",
+    "Ventura が起動する E3-1225 v2、H61、K420 構成向けの OpenCore EFI。"
+  ],
+  "一加 13T 编 LineageOS 用的 local manifest。": [
+    "Local manifest for building LineageOS for the OnePlus 13T.",
+    "OnePlus 13T 向け LineageOS をビルドするための local manifest。"
+  ],
+  "就是你现在看的这个网站。": [
+    "The site you are reading right now.",
+    "いま見ているこのサイトです。"
+  ],
+  "按标称 TDP 估算的每月差额（B − A）": [
+    "Monthly difference based on rated TDP (B − A)",
+    "公称 TDP に基づく月額差（B − A）"
+  ],
+  "核心": [
+    "Cores",
+    "コア数"
+  ],
+  "线程": [
+    "Threads",
+    "スレッド数"
+  ],
+  "基础频率": [
+    "Base clock",
+    "ベースクロック"
+  ],
+  "最高睿频": [
+    "Boost clock",
+    "最大ブーストクロック"
+  ],
+  "三级缓存": [
+    "L3 cache",
+    "L3 キャッシュ"
+  ],
+  "制程": [
+    "Process",
+    "製造プロセス"
+  ],
+  "接口": [
+    "Socket",
+    "ソケット"
+  ],
+  "内存": [
+    "Memory",
+    "メモリ"
+  ],
+  "核显": [
+    "Integrated GPU",
+    "内蔵 GPU"
+  ],
+  "发布": [
+    "Release year",
+    "発売年"
+  ],
+  "每线程价格": [
+    "Price per thread",
+    "スレッドあたりの価格"
+  ],
+  "架构": [
+    "Architecture",
+    "アーキテクチャ"
+  ],
+  "流处理器": [
+    "Shader units",
+    "シェーダー数"
+  ],
+  "显存": [
+    "VRAM",
+    "VRAM"
+  ],
+  "显存类型": [
+    "Memory type",
+    "メモリの種類"
+  ],
+  "位宽": [
+    "Bus width",
+    "バス幅"
+  ],
+  "带宽": [
+    "Bandwidth",
+    "帯域幅"
+  ],
+  "FP32 算力": [
+    "FP32 throughput",
+    "FP32 演算性能"
+  ],
+  "备注": [
+    "Notes",
+    "備考"
+  ],
+  "每 TFLOPS 价格": [
+    "Price per TFLOPS",
+    "TFLOPS あたりの価格"
+  ],
+  "每 GB 显存价格": [
+    "Price per GB of VRAM",
+    "VRAM 1 GB あたりの価格"
+  ],
+  "CPU 配置": [
+    "CPU configuration",
+    "CPU 構成"
+  ],
+  "最高频率": [
+    "Maximum clock",
+    "最大クロック"
+  ],
+  "我的设备": [
+    "My devices",
+    "手持ちの機器"
+  ],
+  "无": [
+    "None",
+    "なし"
+  ],
+  "可用命令": [
+    "Available commands",
+    "利用できるコマンド"
+  ],
+  "我是谁": [
+    "Show profile",
+    "プロフィールを表示"
+  ],
+  "列出目录": [
+    "List sections",
+    "セクション一覧"
+  ],
+  "跳到对应板块（about / skills / lab / projects / rom / contact）": [
+    "Go to a section (about / skills / lab / projects / rom / contact)",
+    "セクションへ移動（about / skills / lab / projects / rom / contact）"
+  ],
+  "看看我的垃圾堆主机": [
+    "Show my PC setup",
+    "PC 構成を表示"
+  ],
+  "列出硬件库": [
+    "List hardware",
+    "ハードウェア一覧"
+  ],
+  "对比硬件参数": [
+    "Compare hardware",
+    "ハードウェアを比較"
+  ],
+  "列出开源项目": [
+    "List open-source projects",
+    "オープンソースプロジェクト一覧"
+  ],
+  "进入一加 13T 刷机区": [
+    "Open OnePlus 13T releases",
+    "OnePlus 13T のリリースを開く"
+  ],
+  "打开 GitHub / 发邮件": [
+    "Open GitHub / contact info",
+    "GitHub / 連絡先を開く"
+  ],
+  "AnRain，PH2。刷机的、写小工具的、捡垃圾的。": [
+    "AnRain, also known as PH2. I flash ROMs, write little tools, and salvage hardware.",
+    "AnRain、別名 PH2。ROM を焼き、小さなツールを作り、ジャンクを拾います。"
+  ],
+  "邮箱地址未公开，请通过 GitHub 或 QQ 群联系。": [
+    "Email is not public. Please use GitHub or the QQ group.",
+    "メールアドレスは非公開です。GitHub または QQ グループをご利用ください。"
+  ],
+  "正在进入刷机区…": [
+    "Opening the ROM archive…",
+    "ROM アーカイブを開いています…"
+  ],
+  "CPU、显卡、SoC 不能混着比。": [
+    "Compare only items from the same category.",
+    "同じカテゴリの製品だけを比較できます。"
+  ],
+  "已同步到页面上的对比工具。": [
+    "The comparison tool has been updated.",
+    "比較ツールに反映しました。"
+  ],
+  "在实验室打开对比": [
+    "Open comparison in the lab",
+    "ラボで比較を開く"
+  ],
+  "输入 help 查看命令": [
+    "Type help to see available commands",
+    "help でコマンド一覧を表示"
+  ],
+  "随便敲。输入": [
+    "Try a command. Type",
+    "コマンドを入力してください。"
+  ],
+  "查看命令，": [
+    "for commands, or",
+    "で一覧、"
+  ],
+  "关闭。": [
+    "to close.",
+    "で閉じます。"
+  ],
+  "陷阱": [
+    "Trap",
+    "罠"
+  ],
+  "底包下载见文末。": [
+    "See the end of the post for the base firmware download.",
+    "ベースファームウェアのダウンロードは記事末尾にあります。"
+  ],
+  "我的黑苹果": [
+    "My Hackintosh",
+    "自分の Hackintosh"
+  ],
+  "DDR3 双通道": [
+    "Dual-channel DDR3",
+    "デュアルチャネル DDR3"
+  ],
+  "DDR3 四通道": [
+    "Quad-channel DDR3",
+    "クアッドチャネル DDR3"
+  ],
+  "DDR4 四通道": [
+    "Quad-channel DDR4",
+    "クアッドチャネル DDR4"
+  ],
+  "DDR4 / DDR5 双通道": [
+    "Dual-channel DDR4 / DDR5",
+    "デュアルチャネル DDR4 / DDR5"
+  ],
+  "DDR4 双通道": [
+    "Dual-channel DDR4",
+    "デュアルチャネル DDR4"
+  ],
+  "我的亮机卡": [
+    "My display GPU",
+    "自分の画面出力用 GPU"
+  ],
+  "亮机够用，照样跑 Ventura": [
+    "Enough for display output; runs Ventura",
+    "画面出力には十分。Ventura も動作"
+  ],
+  "免供电": [
+    "No auxiliary power",
+    "補助電源不要"
+  ],
+  "多数免供电": [
+    "Most models need no auxiliary power",
+    "多くのモデルで補助電源不要"
+  ],
+  "矿卡，无视频输出": [
+    "Mining GPU, no video output",
+    "マイニング用 GPU、映像出力なし"
+  ],
+  "黑苹果免驱": [
+    "Works without extra Hackintosh drivers",
+    "Hackintosh で追加ドライバー不要"
+  ],
+  "被动散热，无视频输出": [
+    "Passively cooled, no video output",
+    "パッシブ冷却、映像出力なし"
+  ],
+  "骁龙 8 至尊版": [
+    "Snapdragon 8 Elite",
+    "Snapdragon 8 Elite"
+  ],
+  "一加 13T（主力测试机）": [
+    "OnePlus 13T (main test device)",
+    "OnePlus 13T（主な検証機）"
+  ],
+  "骁龙 8 Gen 3": [
+    "Snapdragon 8 Gen 3",
+    "Snapdragon 8 Gen 3"
+  ],
+  "骁龙 870": [
+    "Snapdragon 870",
+    "Snapdragon 870"
+  ],
+  "SM8250 内核练手": [
+    "SM8250 kernel experiments",
+    "SM8250 カーネルの実験"
+  ],
+  "骁龙 865": [
+    "Snapdragon 865",
+    "Snapdragon 865"
+  ],
+  "骁龙 845": [
+    "Snapdragon 845",
+    "Snapdragon 845"
+  ],
+  "一加 6": [
+    "OnePlus 6",
+    "OnePlus 6"
+  ],
+  "一加 6（设备树还在折腾）": [
+    "OnePlus 6 (device tree in progress)",
+    "OnePlus 6（デバイスツリー作業中）"
+  ],
+  "你好，这里是 AnRain 的主页。": [
+    "Welcome to AnRain’s homepage.",
+    "AnRain のホームページへようこそ。"
+  ],
+  "用法": [
+    "Usage",
+    "使い方"
+  ],
+  "找不到": [
+    "Not found",
+    "見つかりません"
+  ],
+  "想得美。这些垃圾都是宝贝。": [
+    "Nice try. These scraps are treasures.",
+    "残念。このジャンクは全部宝物です。"
+  ],
+  "拒绝删除。": [
+    "Deletion refused.",
+    "削除を拒否しました。"
+  ],
+  "你进去了，但你出得来吗？": [
+    "You got in. Can you get out? Try exit.",
+    "入れましたね。出られますか？ exit を試してください。"
+  ],
+  "管理员登录": [
+    "Admin sign-in",
+    "管理者ログイン"
+  ],
+  "管理入口": [
+    "Admin access",
+    "管理入口"
+  ],
+  "输入管理员密码，管理发布内容。": [
+    "Enter the administrator password to manage releases.",
+    "管理者パスワードを入力して公開内容を管理します。"
+  ],
+  "管理员密码": [
+    "Administrator password",
+    "管理者パスワード"
+  ],
+  "进入后台": [
+    "Open the admin panel",
+    "管理画面へ"
+  ],
+  "内容管理": [
+    "Content management",
+    "コンテンツ管理"
+  ],
+  "发布管理": [
+    "Release management",
+    "リリース管理"
+  ],
+  "在这里整理每一篇更新日志。": [
+    "Keep every release note in order here.",
+    "すべての更新記録をここで整理します。"
+  ],
+  "新建文章": [
+    "New release",
+    "新規リリース"
+  ],
+  "退出登录": [
+    "Sign out",
+    "ログアウト"
+  ],
+  "主页工作状态": [
+    "Homepage work status",
+    "ホームの作業状況"
+  ],
+  "保存状态": [
+    "Save status",
+    "状況を保存"
+  ],
+  "显示捐赠": [
+    "Donation shown",
+    "寄付を表示"
+  ],
+  "查看": [
+    "View",
+    "表示"
+  ],
+  "编辑": [
+    "Edit",
+    "編集"
+  ],
+  "删除": [
+    "Delete",
+    "削除"
+  ],
+  "确定删除这篇文章吗？此操作无法撤销。": [
+    "Delete this release? This cannot be undone.",
+    "このリリースを削除しますか？元に戻せません。"
+  ],
+  "还没有文章，来发布第一篇吧。": [
+    "No releases yet. Publish the first one.",
+    "リリースはまだありません。最初の1件を公開しましょう。"
+  ],
+  "返回后台": [
+    "Back to admin",
+    "管理画面に戻る"
+  ],
+  "发布内容": [
+    "Release content",
+    "公開内容"
+  ],
+  "正文按输入的换行展示；链接请填写完整地址。": [
+    "Line breaks are preserved. Enter complete links.",
+    "改行はそのまま表示されます。リンクは完全な URL を入力してください。"
+  ],
+  "标题": [
+    "Title",
+    "タイトル"
+  ],
+  "版本": [
+    "Version",
+    "バージョン"
+  ],
+  "例如：第二版": [
+    "For example: second release",
+    "例：第2版"
+  ],
+  "发布日期": [
+    "Release date",
+    "公開日"
+  ],
+  "下载链接": [
+    "Download link",
+    "ダウンロードリンク"
+  ],
+  "额外链接（可选）": [
+    "Extra link (optional)",
+    "追加リンク（任意）"
+  ],
+  "底包、设备树等链接": [
+    "Base firmware or device tree links",
+    "ベースファームウェアやデバイスツリーのリンク"
+  ],
+  "额外链接名称": [
+    "Extra link label",
+    "追加リンクの名前"
+  ],
+  "例如：设备树、C.701 底包": [
+    "For example: device tree, C.701 base",
+    "例：デバイスツリー、C.701 ベース"
+  ],
+  "摘要": [
+    "Summary",
+    "概要"
+  ],
+  "正文": [
+    "Body",
+    "本文"
+  ],
+  "在本篇文章下方显示捐赠弹窗入口": [
+    "Show the donation dialog on this release",
+    "このリリースに寄付ダイアログを表示"
+  ],
+  "保存文章": [
+    "Save release",
+    "リリースを保存"
+  ],
+  "取消": [
+    "Cancel",
+    "キャンセル"
+  ],
+  "尚未设置管理员密码，请运行 go run . -set-password。": [
+    "No administrator password yet. Run go run . -set-password.",
+    "管理者パスワードが未設定です。go run . -set-password を実行してください。"
+  ],
+  "尝试次数过多，请稍后再试。": [
+    "Too many attempts. Try again later.",
+    "試行回数が多すぎます。しばらくしてからお試しください。"
+  ],
+  "密码不正确，或尚未设置管理员密码。": [
+    "Incorrect password, or no administrator password set.",
+    "パスワードが違うか、管理者パスワードが未設定です。"
+  ],
+  "工作状态已更新。": [
+    "Work status updated.",
+    "作業状況を更新しました。"
+  ],
+  "文章已保存。": [
+    "Release saved.",
+    "リリースを保存しました。"
+  ],
+  "文章已删除。": [
+    "Release deleted.",
+    "リリースを削除しました。"
+  ],
+  "工作状态不能超过 120 个字符。": [
+    "Work status cannot exceed 120 characters.",
+    "作業状況は 120 文字以内にしてください。"
+  ],
+  "额外链接": [
+    "Extra link",
+    "追加リンク"
+  ],
+  "归档": [
+    "Archive",
+    "アーカイブ"
+  ],
+  "第二版": [
+    "Second release",
+    "第2版"
+  ],
+  "最新更新日志": [
+    "Latest updates",
+    "最新の更新"
+  ],
+  "归档与说明": [
+    "Archive and notes",
+    "アーカイブと説明"
+  ],
+  "已知问题": [
+    "Known issues",
+    "既知の問題"
+  ],
+  "刷机须知与反馈": [
+    "Flashing instructions and feedback",
+    "書き込みの注意事項とフィードバック"
+  ],
+  "{count} 个公开仓库：从文档扫描到旧硬件 EFI。": [
+    "{count} public repositories: from document scanning to EFI for older hardware.",
+    "公開リポジトリ {count} 件：文書スキャンから旧型 PC の EFI まで。"
+  ],
+  "{count} 节": [
+    "{count} sections",
+    "全 {count} 項"
+  ],
+  "开放反馈": [
+    "Open for reports",
+    "フィードバック受付中"
+  ],
+  "通常在一天内回复": [
+    "Usually replies within a day",
+    "通常1日以内に返信"
+  ],
+  "网站设计": [
+    "Design",
+    "デザイン"
+  ],
+  "天梯图": [
+    "Tier list",
+    "性能ランキング"
+  ],
+  "性能分": [
+    "Score",
+    "スコア"
+  ],
+  "手机 SoC 暂无统一跑分，先看规格对比。": [
+    "No public scores for phone SoCs yet — compare the specs.",
+    "スマホ SoC の公開スコアは未収録。スペックで比較。"
+  ],
+  "返回档案": [
+    "Back to archive",
+    "アーカイブに戻る"
+  ],
+  "下载": [
+    "Download",
+    "ダウンロード"
+  ]
+}

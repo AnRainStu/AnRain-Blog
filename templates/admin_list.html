@@ -1,0 +1,42 @@
+{{define "content"}}
+<section class="section">
+  <div class="admin-head">
+    <div>
+      <small class="label">CONTROL PANEL　//　{{t "内容管理"}}</small>
+      <h1>{{t "发布管理"}}</h1>
+      <p>{{t "在这里整理每一篇更新日志。"}}</p>
+    </div>
+    <div class="actions">
+      <a class="action" href="/admin/posts/new">{{t "新建文章"}}</a>
+      <form method="post" action="/admin/logout"><input type="hidden" name="csrf_token" value="{{.Admin.CSRF}}"/><button class="action quiet" type="submit">{{t "退出登录"}}</button></form>
+    </div>
+  </div>
+  {{if .Admin.Notice}}<p class="notice" role="status">{{.Admin.Notice}}</p>{{end}}
+  <form method="post" action="/admin/status" class="admin-form inline">
+    <input type="hidden" name="csrf_token" value="{{.Admin.CSRF}}"/>
+    <label>{{t "主页工作状态"}}<input name="work_status" maxlength="120" value="{{.Work}}"/></label>
+    <button class="action quiet" type="submit">{{t "保存状态"}}</button>
+  </form>
+  <div class="admin-list">
+    {{range .Admin.Posts}}
+    <article class="admin-row">
+      <div>
+        <span class="label">{{.Category}}</span>
+        <h3>{{.Title}}</h3>
+        <small>{{.PublishedAt}} · {{.Version}}{{if .ShowDonation}} · {{t "显示捐赠"}}{{end}}</small>
+      </div>
+      <div class="admin-row-actions">
+        <a href="{{postHref "/" .ID}}">{{t "查看"}}</a>
+        <a href="/admin/posts/{{.ID}}/edit">{{t "编辑"}}</a>
+        <form method="post" action="/admin/posts/{{.ID}}/delete" onsubmit="return confirm('{{t "确定删除这篇文章吗？此操作无法撤销。"}}')">
+          <input type="hidden" name="csrf_token" value="{{$.Admin.CSRF}}"/>
+          <button class="danger" type="submit">{{t "删除"}}</button>
+        </form>
+      </div>
+    </article>
+    {{else}}
+    <p>{{t "还没有文章，来发布第一篇吧。"}}</p>
+    {{end}}
+  </div>
+</section>
+{{end}}

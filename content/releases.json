@@ -1,0 +1,93 @@
+[
+  {
+    "id": 7,
+    "title": "PH2 移植｜一加 13T · HyperOS 4.0",
+    "category": "移植 ROM",
+    "version": "HyperOS 4.0",
+    "summary": "HyperOS 4.0 移植包。",
+    "body": "【最新更新日志】\nHyperOS 4.0 移植包发布。\n\n【刷机须知与反馈】\n刷机前请先确认底包要求，底包下载见文末。\n在群内反馈 BUG 时，请务必附带抓取日志（Log）。",
+    "download_url": "https://1813425761.share.123pan.cn/123pan/Rz6UVv-z0sK3?pwd=SNaY#",
+    "extra_url": "",
+    "extra_label": "",
+    "published_at": "2026-11-22",
+    "support": false
+  },
+  {
+    "id": 1,
+    "title": "Android 17 类原生",
+    "category": "Android 17",
+    "version": "11.13",
+    "summary": "Infinity X、LineageOS 24.0 与 uwuAOSP 更新记录。",
+    "body": "【最新更新日志】\nInfinity X 更新 11.13 版。\n\nLineageOS 24.0 · 11 月 11 日版\n- 构建、设备树及 manifest 参考：https://github.com/AnRainStu/android_device_oneplus_pagani\n- 由 awaxaga 的设备树修改。\n- 修复了指纹识别，正在新增 Oplus 相机。\n- 解决了提出问题的人（假的；解决了已知问题。\n- 解决了群主没有失去生活的风险。\n\nuwuAOSP 17.0.181 · 快充更新\n- 已验证 5A PPS 快充的可行性。\n- 修复一加 13T 的无线充电误报。\n- 修复了圆角锯齿，感谢 awa。\n\n【归档与说明】\nAndroid 16 在下方公告。\n\n【已知问题】\ninfinity x需要使用指纹修复模块\n\n【刷机须知与反馈】\n需清刷。默认熔断包。不锁 BL。\n求求大家给孩子点捐赠吧 QAQ。",
+    "download_url": "https://1813425761.share.123pan.cn/123pan/Rz6UVv-UVkt3?pwd=LOdB#",
+    "extra_url": "https://github.com/AnRainStu/android_device_oneplus_pagani",
+    "extra_label": "设备树",
+    "published_at": "2026-11-13",
+    "support": true
+  },
+  {
+    "id": 3,
+    "title": "Android 16 类原生",
+    "category": "Android 16",
+    "version": "归档",
+    "summary": "InfinityX、MistOS、uwuAOSP 与 Avium 更新和下载。",
+    "body": "【最新更新日志】\n- InfinityX：11 月 12 日发布完美版，新增 Flyme 小窗、InstallerX 安装器。\n- MistOS：8 月 5 日发布新包。\n- uwuAOSP：8 月 5 日发布新包。\n- Avium：8 月 1 日更新。\n\n【归档与说明】\naxion 系列。\n\n【已知问题】\n屏幕圆角存在锯齿现象，Infinity 已修复。\n\n【刷机须知与反馈】\n如需保留“未熔断”状态，请在刷机时自行替换四个分区。\n在群内反馈 BUG 时，请务必附带抓取日志（Log）或提供详细的触发信息，以便快速定位问题。",
+    "download_url": "https://1813425761.share.123pan.cn/123pan/Rz6UVv-qzvu3?pwd=viFH#",
+    "extra_url": "https://1813425761.share.123pan.cn/123pan/Rz6UVv-3H5K3?pwd=VO1f#",
+    "extra_label": "C.701 底包",
+    "published_at": "2026-11-12",
+    "support": true
+  },
+  {
+    "id": 2,
+    "title": "PH2 移植纯净版｜一加 13T · Flyme 12.7",
+    "category": "移植 ROM",
+    "version": "Flyme 12.7",
+    "summary": "免费包，为人民服务。替换谷歌相机，修复若干问题。",
+    "body": "免费包免费包免费包，不收群众一针一线奥。主打一个为人民服务，倒卖四封。\n11-14更新日志？：\n# PH2 2026-11-14 更新记录\n\n- AI 键自定义 1.1：单击、长按均可重新选择“系统默认”，增加“恢复全部默认”。实机点击并读回底层设置，单击恢复 28（Aicy 识屏），长按恢复 23（笔记 AI 收藏）；两项同时恢复通过。\n- 原生静态玻璃卡片、渐变背景、新应用图标、玻璃动作弹窗和可搜索应用列表；没有新增后台服务、定时动画或持续模糊。\n- AI 应用放入 priv-app，原 WRITE_SETTINGS 权限保存动作已通过；保留长按松手不触发单击的修复。\n- 系统标准环境光传感器现已注册，遮挡/灯照测试确认自动亮度变化正常。\n- 保留开发者设置的持久日志能力检查修复。\n- SELinux 为 Enforcing\n\n\n\n- 替换了原相机为谷歌相机\n\n底包：C.701。刷完 701 底包后，不要强力线刷，不要强力线刷，不要强力线刷。",
+    "download_url": "https://1813425761.share.123pan.cn/123pan/Rz6UVv-50sK3?pwd=3FJA#",
+    "extra_url": "https://1813425761.share.123pan.cn/123pan/Rz6UVv-3H5K3?pwd=VO1f#",
+    "extra_label": "C.701 底包",
+    "published_at": "2026-11-12",
+    "support": true
+  },
+  {
+    "id": 4,
+    "title": "PH2 移植｜一加 13T · Nothing OS 4.0",
+    "category": "移植 ROM",
+    "version": "第二版",
+    "summary": "修复开发者选项、部分音频库、铃声与震动，运营商视频通话部分修复。",
+    "body": "第二版更新：修复开发者选项打不开、一些音频库；铃声、震动完美，运营商视频通话部分修复。\n\n底包：C.701。原先 Nothing OS 的可以直接脏刷。\n相机请自行使用 Windows 脚本安装（因使用开源谷歌相机）。\nNothing OS 调度差，自行使用 sence 调度，不可以用 ColorOS 的。\nSELinux 严格，除人脸不可用外无异常。",
+    "download_url": "https://1813425761.share.123pan.cn/123pan/Rz6UVv-L0sK3?pwd=w9Rh#",
+    "extra_url": "https://1813425761.share.123pan.cn/123pan/Rz6UVv-3H5K3?pwd=VO1f#",
+    "extra_label": "C.701 底包",
+    "published_at": "2026-10-29",
+    "support": false
+  },
+  {
+    "id": 6,
+    "title": "移植 ColorApp",
+    "category": "应用移植",
+    "version": "ColorApp",
+    "summary": "ColorApp 移植资源下载。",
+    "body": "移植 ColorApp。",
+    "download_url": "https://1813425761.share.123pan.cn/123pan/Rz6UVv-6zvu3?pwd=z78w#",
+    "extra_url": "",
+    "extra_label": "",
+    "published_at": "2026-10-02",
+    "support": false
+  },
+  {
+    "id": 5,
+    "title": "PH2 官改纯净版｜一加 13T · ColorOS 17",
+    "category": "官改 ROM",
+    "version": "ColorOS 17",
+    "summary": "解锁 FB，清理广告与推荐，替换浏览器和系统安装器。",
+    "body": "解锁了 FB。\n\n广告与推荐清理：移除独立广告服务、锁屏画报、浏览器视频推荐、游戏中心、小游戏及智能推荐服务。\n预装应用精简：移除音乐、阅读、OPPO 视频、帮助与反馈、儿童空间、家人守护、快应用框架及配套服务、安全键盘。\n进一步精简：移除 OPPO 商城、翻译、一加社区、我的一加、OPPO 健康、邮件、小布指令、禅定空间、逍遥游。这部分仅移除应用本体，保留共用依赖组件。\n系统更新处理：移除 OTA、系统应用升级服务、升级辅助及升级指南。\n开机向导调整：关闭开机精选应用及商店引导，处理增强服务中的相关入口；用户体验计划、系统设置个性化推荐默认关闭。\n\n浏览器替换为 Via，系统安装器替换为 InstallerX-Revived PH2 手动适配版。\n保留账号登录、软件商店、云同步、系统推送、查找手机、正常输入法和游戏助手；SELinux 策略保持原样。",
+    "download_url": "https://1813425761.share.123pan.cn/123pan/Rz6UVv-IX8K3?pwd=Dx1v#",
+    "extra_url": "",
+    "extra_label": "",
+    "published_at": "2026-10-02",
+    "support": false
+  }
+]

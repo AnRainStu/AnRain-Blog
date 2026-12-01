@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+data/
+.env
+.env.local
+playwright-report/
+test-results/
+anrain-server
+fieldnotes
+.tmp/

@@ -1,0 +1,7 @@
+---
+import {translate} from "../../i18n";
+const t=translate(Astro.url.pathname);
+interface Props {icon?:boolean;dialogOnly?:boolean}
+const {icon=false,dialogOnly=false}=Astro.props;
+---
+{!dialogOnly&&<button class="support" aria-label={icon?t("请作者喝可乐"):undefined}>{icon?'♡':`${t("请作者喝可乐")} ♡`}</button>}<dialog id="support" aria-labelledby="support-title"><form method="dialog"><button aria-label={t("关闭")}>×</button></form><h2 id="support-title">{t("请作者喝可乐")}</h2><p>{t("自愿捐赠，不强制收费。")}</p><img src="/support.jpg" alt={t("作者提供的捐赠收款码")} loading="lazy"/></dialog>
