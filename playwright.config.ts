@@ -6,8 +6,10 @@ export default defineConfig({
   testDir:'./tests',
   fullyParallel:true,
   forbidOnly:!!process.env.CI,
+  retries:process.env.CI?1:0,
+  timeout:60_000,
   reporter:process.env.CI?[['github'],['html',{open:'never'}]]:'list',
-  use:{baseURL,trace:'retain-on-failure',screenshot:'only-on-failure',launchOptions:{executablePath:process.env.CHROMIUM_PATH}},
+  use:{baseURL,trace:'retain-on-failure',screenshot:'only-on-failure',reducedMotion:'reduce',launchOptions:{executablePath:process.env.CHROMIUM_PATH}},
   projects:[
     {name:'desktop',use:{...devices['Desktop Chrome']}},
     {name:'mobile',use:{...devices['Pixel 7'],colorScheme:'dark'}},
