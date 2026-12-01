@@ -45,3 +45,61 @@ jobs:
             playwright-report/
             test-results/
           if-no-files-found: ignore
+
+  # 主服务器同步：在 main 上通过检查后构建并上传到生产目录，重启服务。
+  # 需要的仓库 Secrets：DEPLOY_HOST、DEPLOY_SSH_KEY（私钥），可选 DEPLOY_USER（默认 root）、DEPLOY_PORT（默认 22）。
+  # 可选仓库 Variables：DEPLOY_PATH（默认 /opt/anrainstudio-go/app）、SITE_URL、SITE_HOST。
+  # 未配置 DEPLOY_SSH_KEY 时会自动跳过，不会让 CI 变红。
+  deploy:
+    name: Sync to production
+    needs: checks
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment:
+      name: production
+      url: https://${{ vars.SITE_HOST || 'phh2.top' }}
+    env:
+      SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+      DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+      DEPLOY_PORT: ${{ secrets.DEPLOY_PORT || '22' }}
+      DEPLOY_USER: ${{ secrets.DEPLOY_USER || 'root' }}
+      DEPLOY_PATH: ${{ vars.DEPLOY_PATH || '/opt/anrainstudio-go/app' }}
+      SITE_URL: ${{ vars.SITE_URL || 'https://phh2.top' }}
+      SITE_HOST: ${{ vars.SITE_HOST || 'phh2.top' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 26.13.0
+          cache: npm
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.27'
+          cache: true
+      - name: Build frontend
+        run: |
+          npm ci
+          npm run build
+      - name: Build server
+        run: go build -trimpath -ldflags "-s -w" -o anrain-server .
+      - name: Configure SSH
+        if: env.SSH_KEY != ''
+        run: |
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy
+          chmod 600 ~/.ssh/deploy
+          ssh-keyscan -p "$DEPLOY_PORT" -H "$DEPLOY_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+      - name: Upload and restart
+        if: env.SSH_KEY != ''
+        run: |
+          SSH="ssh -i ~/.ssh/deploy -p $DEPLOY_PORT -o BatchMode=yes -o StrictHostKeyChecking=yes"
+          rsync -az --delete -e "$SSH" dist/ "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH/dist/"
+          rsync -az -e "$SSH" anrain-server templates/ assets/ content/ "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH/"
+          $SSH "$DEPLOY_USER@$DEPLOY_HOST" "systemctl restart anrain-rom-blog && sleep 2 && systemctl is-active anrain-rom-blog"
+      - name: Health check
+        if: env.SSH_KEY != ''
+        run: curl -fsS -o /dev/null -w '%{http_code}\n' "https://$SITE_HOST/"
+      - name: Skipped
+        if: env.SSH_KEY == ''
+        run: echo "DEPLOY_SSH_KEY 未配置，跳过主服务器同步。"
